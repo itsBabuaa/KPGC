@@ -1,0 +1,369 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - Kisan P.G. College</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+
+    <!-- Top Bar -->
+    <div class="top-bar d-none d-lg-block">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <a href="mailto:kpgchata@gmail.com" class="me-4"><i
+                            class="fas fa-envelope me-2"></i>kpgchata@gmail.com</a>
+                    <a href="tel:+919876543210" class="me-4"><i class="fas fa-phone-alt me-2"></i>+91 98765 43210</a>
+                    <span><i class="fas fa-map-marker-alt me-2"></i>NH24 Hata, Kushinagar U.P.</span>
+                </div>
+                <div class="col-md-4 text-end">
+                    <span><i class="fas fa-clock me-2"></i>Mon - Sat: 9:00 AM - 4:00 PM</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="images/logo/logo.png" alt="Kisan P.G. College Logo" class="me-2" style="max-height: 50px;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            About
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+                            <li><a class="dropdown-item" href="about.html">About Us</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="admissionDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Admission
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="admissionDropdown">
+                            <li><a class="dropdown-item" href="admission.html">Apply Now</a></li>
+                            <li><a class="dropdown-item" href="admission.html#process">Process</a></li>
+                            <li><a class="dropdown-item" href="admission.html#fees">Fee Structure</a></li>
+                            <li><a class="dropdown-item" href="admission.html#instructions">Student Instructions</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="academicDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Academic
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="academicDropdown">
+                            <li><a class="dropdown-item" href="faculty.html">Faculty</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="events.html">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="notice-board.html">Notice Board</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header"
+        style="background: linear-gradient(rgba(11, 94, 57, 0.8), rgba(11, 94, 57, 0.8)), url('images/slider/slider1.jpg') center/cover;">
+        <div class="container text-center">
+            <h1>Campus Events</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb breadcrumb-custom">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Events</li>
+                </ol>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <section class="section-padding pt-5">
+        <div class="container">
+            <div class="row mb-5 text-center">
+                <div class="col-12">
+                    <h3 class="section-title">Upcoming & Past Events</h3>
+                    <p class="text-muted">Discover the vibrant campus life, seminars, cultural fests, and sports
+                        activities.</p>
+
+                    <!-- Filter Buttons -->
+                    <div class="mt-4">
+                        <button class="btn btn-primary-custom me-2 mb-2">All Events</button>
+                        <button class="btn btn-outline-success me-2 mb-2"
+                            style="border-color: var(--primary-color); color: var(--primary-color);">Academic
+                            Seminars</button>
+                        <button class="btn btn-outline-success me-2 mb-2"
+                            style="border-color: var(--primary-color); color: var(--primary-color);">Cultural
+                            Fests</button>
+                        <button class="btn btn-outline-success mb-2"
+                            style="border-color: var(--primary-color); color: var(--primary-color);">Sports</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Event 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card event-card h-100">
+                        <div class="event-card-img-wrapper">
+                            <img src="images/events/Holi_2024-03-25/holi_2024.jpg" alt="Holi 2026">
+                            <div class="event-date">
+                                <span>13</span>
+                                <small>Mar</small>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="event-meta">
+                                <i class="fas fa-map-marker-alt"></i> College Campus | <i class="far fa-clock ms-2"></i>
+                                10:00 AM
+                            </div>
+                            <h5 class="card-title">Holi 2026: Rangotsav – Unity in Colors</h5>
+                            <p class="card-text text-muted">Holi 2026, on March 13–14, celebrates spring and the victory
+                                of good over evil with vibrant colors and togetherness.</p>
+                            <a href="#" class="text-success text-decoration-none fw-bold"
+                                style="color: var(--primary-color) !important;">Read More <i
+                                    class="fas fa-angle-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Event 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card event-card h-100">
+                        <div class="event-card-img-wrapper">
+                            <img src="images/events/Republic_Day_2024-01-26/republic_day.jpg" alt="Republic Day">
+                            <div class="event-date">
+                                <span>26</span>
+                                <small>Jan</small>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="event-meta">
+                                <i class="fas fa-map-marker-alt"></i> College Campus | <i class="far fa-clock ms-2"></i>
+                                09:00 AM
+                            </div>
+                            <h5 class="card-title">77th Republic Day of India</h5>
+                            <p class="card-text text-muted">India's 77th Republic Day on January 26, 2026 – Swarnim
+                                Bharat: Virasat Aur Vikas.</p>
+                            <a href="#" class="text-success text-decoration-none fw-bold"
+                                style="color: var(--primary-color) !important;">Read More <i
+                                    class="fas fa-angle-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Event 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card event-card h-100">
+                        <div class="event-card-img-wrapper">
+                            <img src="images/events/Holi_2024-03-25/holi_2024.jpg" alt="College Event">
+                            <div class="event-date">
+                                <span>05</span>
+                                <small>Nov</small>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="event-meta">
+                                <i class="fas fa-map-marker-alt"></i> College Ground | <i class="far fa-clock ms-2"></i>
+                                09:00 AM
+                            </div>
+                            <h5 class="card-title">Inter-College Sports Meet</h5>
+                            <p class="card-text text-muted">Cheer for our athletes as they compete in cricket, football,
+                                and athletics events.</p>
+                            <a href="#" class="text-success text-decoration-none fw-bold"
+                                style="color: var(--primary-color) !important;">Read More <i
+                                    class="fas fa-angle-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Event 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card event-card h-100">
+                        <div class="event-card-img-wrapper">
+                            <img src="images/events/Republic_Day_2024-01-26/republic_day.jpg" alt="College Event">
+                            <div class="event-date" style="background-color: #dc3545;">
+                                <span>14</span>
+                                <small>Nov</small>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="event-meta">
+                                <i class="fas fa-map-marker-alt"></i> Health Center | <i class="far fa-clock ms-2"></i>
+                                08:00 AM
+                            </div>
+                            <h5 class="card-title">Blood Donation Camp</h5>
+                            <p class="card-text text-muted">A noble initiative organized by NSS unit. Be a hero, donate
+                                blood and save lives.</p>
+                            <a href="#" class="text-success text-decoration-none fw-bold"
+                                style="color: var(--primary-color) !important;">Read More <i
+                                    class="fas fa-angle-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Event 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card event-card h-100">
+                        <div class="event-card-img-wrapper">
+                            <img src="images/slider/slider1.jpg" alt="College Event">
+                            <div class="event-date">
+                                <span>25</span>
+                                <small>Nov</small>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="event-meta">
+                                <i class="fas fa-map-marker-alt"></i> IT Block | <i class="far fa-clock ms-2"></i> 09:30
+                                AM
+                            </div>
+                            <h5 class="card-title">Tech Symposium & Exhibition</h5>
+                            <p class="card-text text-muted">Showcasing innovative projects by BCA/B.Sc IT students
+                                focusing on AI and IoT.</p>
+                            <a href="#" class="text-success text-decoration-none fw-bold"
+                                style="color: var(--primary-color) !important;">Read More <i
+                                    class="fas fa-angle-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Event 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card event-card h-100">
+                        <div class="event-card-img-wrapper">
+                            <img src="images/slider/slider2.jpg" alt="College Event">
+                            <div class="event-date" style="background-color: var(--primary-color);">
+                                <span>10</span>
+                                <small>Dec</small>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="event-meta">
+                                <i class="fas fa-map-marker-alt"></i> Open Air Theatre | <i
+                                    class="far fa-clock ms-2"></i> 10:30 AM
+                            </div>
+                            <h5 class="card-title">Annual Convocation Ceremony</h5>
+                            <p class="card-text text-muted">Celebrating the academic achievements of our graduating
+                                batch. Degrees will be conferred to UG/PG students.</p>
+                            <a href="#" class="text-success text-decoration-none fw-bold"
+                                style="color: var(--primary-color) !important;">Read More <i
+                                    class="fas fa-angle-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="row mt-5">
+                <div class="col-12 d-flex justify-content-center">
+                    <nav aria-label="Event Pagination">
+                        <ul class="pagination">
+                            <li class="page-item disabled">
+                                <a class="page-link" href="#" tabindex="-1" aria-disabled="true">Previous</a>
+                            </li>
+                            <li class="page-item active"><a class="page-link" href="#"
+                                    style="background-color: var(--primary-color); border-color: var(--primary-color);">1</a>
+                            </li>
+                            <li class="page-item"><a class="page-link" href="#"
+                                    style="color: var(--primary-color);">2</a></li>
+                            <li class="page-item">
+                                <a class="page-link" href="#" style="color: var(--primary-color);">Next</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row mb-5">
+                ...
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <a class="navbar-brand d-flex align-items-center mb-4 text-white text-decoration-none"
+                        href="index.html">
+                        <i class="fas fa-graduation-cap fa-2x me-2" style="color: var(--secondary-color);"></i>
+                        <div style="font-weight: 800; font-size: 1.5rem;">
+                            Kisan <span style="color: var(--secondary-color);">P.G. College</span>
+                        </div>
+                    </a>
+                    <p>किसान पी.जी. कॉलेज, पकोली, हाता, कुशीनगर, दीन दयाल उपाध्याय गोरखपुर विश्वविद्यालय से संबद्ध, 1995
+                        से UG और PG कार्यक्रमों के माध्यम से शैक्षिक उत्कृष्टता और समग्र विकास को बढ़ावा देता है।</p>
+                    <div class="social-icons mt-4">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-lg-0">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="admission.html">Admission</a></li>
+                        <li><a href="faculty.html">Faculty</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="notice-board.html">Notice Board</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4 mb-lg-0">
+                    <h5>Academic</h5>
+                    <ul>
+                        <li><a href="#">Undergraduate Courses</a></li>
+                        <li><a href="#">Postgraduate Courses</a></li>
+                        <li><a href="#">Syllabus</a></li>
+                        <li><a href="#">Library</a></li>
+                        <li><a href="#">Results</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5>Contact Info</h5>
+                    <div class="footer-contact">
+                        <p class="d-flex"><i class="fas fa-map-marker-alt mt-1"></i> <span>NH24 Hata, Kushinagar, Uttar
+                                Pradesh</span></p>
+                        <p class="d-flex"><i class="fas fa-phone-alt mt-1"></i> <span>+91 98765 43210<br>+91 87654
+                                32109</span></p>
+                        <p class="d-flex"><i class="fas fa-envelope mt-1"></i> <span>kpgchata@gmail.com</span>
+                        </p>
+                        <p class="d-flex"><i class="fas fa-clock mt-1"></i> <span>Mon - Sat: 9:00 AM - 4:00 PM</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; 2023 Kisan P.G. College. All Rights Reserved. Designed by Student.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
